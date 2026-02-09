@@ -51,15 +51,15 @@ It intentionally includes only model links, benchmark outputs, and sanitized eva
 
 ### Core Metrics (Base vs Adapter)
 
-![Core Metrics](./base_vs_adapter_metrics.png)
+![Core Metrics](./assets/base_vs_adapter_metrics.png)
 
 ### Error Profile (False Positives / False Negatives)
 
-![Error Profile](./base_vs_adapter_errors.png)
+![Error Profile](./assets/base_vs_adapter_errors.png)
 
 ### Improvement Deltas (Adapter - Base)
 
-![Improvement Deltas](./base_vs_adapter_deltas.png)
+![Improvement Deltas](./assets/base_vs_adapter_deltas.png)
 
 All visuals are generated from sanitized aggregate metrics in `comparison_report_sanitized.json`.
 
