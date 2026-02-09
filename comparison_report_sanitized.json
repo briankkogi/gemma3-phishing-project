@@ -4,6 +4,11 @@
   "total_examples": 200,
   "labeled_examples": 200,
   "unlabeled_examples": 0,
+  "dataset_profile": {
+    "phishing_count": 66,
+    "safe_count": 134,
+    "phishing_prevalence": 0.33
+  },
   "summary": {
     "base_model": {
       "accuracy": 0.735,
@@ -28,15 +33,94 @@
       "total": 200
     }
   },
+  "derived_metrics": {
+    "base_model": {
+      "safe_precision": 0.987952,
+      "safe_recall": 0.61194,
+      "safe_f1": 0.75576,
+      "fpr": 0.38806,
+      "fnr": 0.015152,
+      "balanced_accuracy": 0.798394
+    },
+    "finetuned": {
+      "safe_precision": 0.992593,
+      "safe_recall": 1.0,
+      "safe_f1": 0.996283,
+      "fpr": 0.0,
+      "fnr": 0.015152,
+      "balanced_accuracy": 0.992424
+    }
+  },
+  "deltas_adapter_minus_base": {
+    "accuracy": 0.26,
+    "phishing_precision": 0.444444,
+    "phishing_recall": 0.0,
+    "phishing_f1": 0.281983,
+    "safe_precision": 0.004641,
+    "safe_recall": 0.38806,
+    "safe_f1": 0.240522,
+    "fpr": -0.38806,
+    "fnr": 0.0,
+    "balanced_accuracy": 0.19403,
+    "fp_reduction": 52,
+    "fn_reduction": 0
+  },
   "improvements": {
     "both_correct": 147,
     "fixed_by_finetune": 52,
     "broken_by_finetune": 0,
     "both_wrong": 1
   },
+  "disagreement_analysis": {
+    "disagreements_count": 52,
+    "disagreements_by_gold_label": {
+      "safe": 52,
+      "phishing": 0
+    },
+    "prediction_transitions": {
+      "safe_to_safe": 83,
+      "safe_to_phishing": 0,
+      "phishing_to_safe": 52,
+      "phishing_to_phishing": 65
+    }
+  },
   "confidence_analysis": {
     "ft_avg_confidence_when_correct": 0.998734,
-    "ft_avg_confidence_when_wrong": 0.147915
+    "ft_avg_confidence_when_wrong": 0.147915,
+    "predicted_class_confidence_quantiles": {
+      "base_correct": {
+        "n": 147,
+        "p50": 1.0,
+        "p90": 1.0,
+        "min": 0.622,
+        "max": 1.0
+      },
+      "base_wrong": {
+        "n": 53,
+        "p50": 1.0,
+        "p90": 1.0,
+        "min": 0.731059,
+        "max": 1.0
+      },
+      "ft_correct": {
+        "n": 199,
+        "p50": 0.999949,
+        "p90": 0.999997,
+        "min": 0.866697,
+        "max": 0.999999
+      },
+      "ft_wrong": {
+        "n": 1,
+        "p50": 0.852085,
+        "p90": 0.852085,
+        "min": 0.852085,
+        "max": 0.852085
+      }
+    }
   },
-  "disagreements_count": 52
+  "privacy": {
+    "aggregate_only": true,
+    "contains_raw_snippets": false,
+    "contains_per_example_predictions": false
+  }
 }
