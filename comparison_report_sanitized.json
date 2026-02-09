@@ -1,0 +1,42 @@
+{
+  "base_model": "google/gemma-3-4b-it",
+  "finetuned_repo": "briankkogi/gemma3-phishing-main-v1",
+  "total_examples": 200,
+  "labeled_examples": 200,
+  "unlabeled_examples": 0,
+  "summary": {
+    "base_model": {
+      "accuracy": 0.735,
+      "phishing_precision": 0.555556,
+      "phishing_recall": 0.984848,
+      "phishing_f1": 0.710383,
+      "tp": 65,
+      "tn": 82,
+      "fp": 52,
+      "fn": 1,
+      "total": 200
+    },
+    "finetuned": {
+      "accuracy": 0.995,
+      "phishing_precision": 1.0,
+      "phishing_recall": 0.984848,
+      "phishing_f1": 0.992366,
+      "tp": 65,
+      "tn": 134,
+      "fp": 0,
+      "fn": 1,
+      "total": 200
+    }
+  },
+  "improvements": {
+    "both_correct": 147,
+    "fixed_by_finetune": 52,
+    "broken_by_finetune": 0,
+    "both_wrong": 1
+  },
+  "confidence_analysis": {
+    "ft_avg_confidence_when_correct": 0.998734,
+    "ft_avg_confidence_when_wrong": 0.147915
+  },
+  "disagreements_count": 52
+}
