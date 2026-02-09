@@ -6,16 +6,16 @@
 
 ## Overview
 
-This repository is a portfolio showcase of an end-to-end LLM fine-tuning workflow for phishing email classification with Gemma 3.
+This repository is a showcase of an end to end LLM fine-tuning workflow for phishing email classification with Gemma 3.
 
-It intentionally includes only model links, benchmark outputs, and sanitized evaluation artifacts (no training or inference source code).
+It intentionally includes only model links, benchmark outputs and sanitized evaluation artifacts (no training or inference source code).
 
 ## Published Artifacts
 
 | Artifact | Link | Notes |
 |---|---|---|
 | LoRA Adapter (v1) | [briankkogi/gemma3-phishing-main-v1](https://huggingface.co/briankkogi/gemma3-phishing-main-v1) | Main fine-tuned adapter model card and details |
-| Merged BF16 Model | [briankkogi/gemma3-phishing-v1-bf16](https://huggingface.co/briankkogi/gemma3-phishing-v1-bf16) | Deployment-ready merged checkpoint |
+| Merged BF16 Model | [briankkogi/gemma3-phishing-v1-bf16](https://huggingface.co/briankkogi/gemma3-phishing-v1-bf16) | Deployment ready merged checkpoint |
 | Sanitized Comparison Report | [comparison_report_sanitized.json](./comparison_report_sanitized.json) | Aggregate metrics only (no raw email snippets) |
 
 ## V1 Results (Training Run)
@@ -61,7 +61,7 @@ It intentionally includes only model links, benchmark outputs, and sanitized eva
 
 ![Improvement Deltas](./assets/base_vs_adapter_deltas.png)
 
-All visuals are generated from sanitized aggregate metrics in `comparison_report_sanitized.json`.
+All visuals are generated from sanitized aggregate metrics in `comparison_report_sanitized.json` using MATLAB.
 
 ## Capabilities Demonstrated
 
